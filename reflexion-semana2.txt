@@ -1,0 +1,7 @@
+Es importante porque la terminal permite a un desarrollador moverse rápidamente entre carpetas, crear, editar y organizar archivos de forma eficiente.
+Además, muchas herramientas de programación y control de versiones como Git funcionan desde la terminal, lo que facilita automatizar tareas, ejecutar
+proyectos y trabajar de manera más profesional y ordenada.
+
+También ayuda a comprender mejor la estructura interna de un proyecto y el funcionamiento del sistema operativo. Usar la terminal mejora la 
+productividad, ya que muchas acciones se realizan más rápido con comandos que usando ventanas gráficas, permitiendo al desarrollador tener mayor
+control sobre sus archivos y procesos de trabajo.
